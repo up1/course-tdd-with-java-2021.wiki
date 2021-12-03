@@ -22,13 +22,6 @@
 * [x] ใช้เวลาในการทดสอบนาน
 * [x] ทดสอบไม่ครอบคลุมทุก ๆ feature
 
-## Test double ประกอบไปด้วยอะไรบ้าง ?
-* [x] Dummy
-* [x] Stub
-* [x] Spy
-* [x] Mock object
-* [x] Fake
-
 ## แนวคิด TDD ทำเพื่ออะไร ?
 * [ ] หาข้อผิดพลาด
 * [x] ป้องกันข้อผิดพลาด
@@ -45,5 +38,19 @@
 ## เป้าหมายของ Unit testing คืออะไร
 * [ ] ทำให้มั่นใจว่าระบบงานในภาพรวมทำงานได้ตามที่คาดหวัง
 * [x] ทำให้ developer/programmer มั่นใจในการเปลี่ยนแปลง code
+
+## Test double ประกอบไปด้วยอะไรบ้าง ?
+* [x] Dummy
+* [x] Stub
+* [x] Spy
+* [x] Mock object
+* [x] Fake
+
+## Library สำหรับการทำ test double มีอะไรบ้าง ?
+* [x] Mockito
+* [x] JMock
+* [ ] JUnit
+* [x] PowerMock
+* [ ] Hamcrest
 
 
